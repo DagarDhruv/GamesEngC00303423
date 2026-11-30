@@ -1,0 +1,184 @@
+===== lab09_tests (correct build) =====
+Running main() from /Users/dhruvdagar/Documents/board/GamesEngC00303423/C00303423/Lab09/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 34 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 14 tests from EachChoice/ISPFixture
+[ RUN      ] EachChoice/ISPFixture.Behaves/0
+[       OK ] EachChoice/ISPFixture.Behaves/0 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/1
+[       OK ] EachChoice/ISPFixture.Behaves/1 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/2
+[       OK ] EachChoice/ISPFixture.Behaves/2 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/3
+[       OK ] EachChoice/ISPFixture.Behaves/3 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/4
+[       OK ] EachChoice/ISPFixture.Behaves/4 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/5
+[       OK ] EachChoice/ISPFixture.Behaves/5 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/6
+[       OK ] EachChoice/ISPFixture.Behaves/6 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/7
+[       OK ] EachChoice/ISPFixture.Behaves/7 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/8
+[       OK ] EachChoice/ISPFixture.Behaves/8 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/9
+[       OK ] EachChoice/ISPFixture.Behaves/9 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/10
+[       OK ] EachChoice/ISPFixture.Behaves/10 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/11
+[       OK ] EachChoice/ISPFixture.Behaves/11 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/12
+[       OK ] EachChoice/ISPFixture.Behaves/12 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/13
+[       OK ] EachChoice/ISPFixture.Behaves/13 (0 ms)
+[----------] 14 tests from EachChoice/ISPFixture (0 ms total)
+
+[----------] 20 tests from Pairwise/ISPFixture
+[ RUN      ] Pairwise/ISPFixture.Behaves/0
+[       OK ] Pairwise/ISPFixture.Behaves/0 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/1
+[       OK ] Pairwise/ISPFixture.Behaves/1 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/2
+[       OK ] Pairwise/ISPFixture.Behaves/2 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/3
+[       OK ] Pairwise/ISPFixture.Behaves/3 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/4
+[       OK ] Pairwise/ISPFixture.Behaves/4 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/5
+[       OK ] Pairwise/ISPFixture.Behaves/5 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/6
+[       OK ] Pairwise/ISPFixture.Behaves/6 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/7
+[       OK ] Pairwise/ISPFixture.Behaves/7 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/8
+[       OK ] Pairwise/ISPFixture.Behaves/8 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/9
+[       OK ] Pairwise/ISPFixture.Behaves/9 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/10
+[       OK ] Pairwise/ISPFixture.Behaves/10 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/11
+[       OK ] Pairwise/ISPFixture.Behaves/11 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/12
+[       OK ] Pairwise/ISPFixture.Behaves/12 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/13
+[       OK ] Pairwise/ISPFixture.Behaves/13 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/14
+[       OK ] Pairwise/ISPFixture.Behaves/14 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/15
+[       OK ] Pairwise/ISPFixture.Behaves/15 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/16
+[       OK ] Pairwise/ISPFixture.Behaves/16 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/17
+[       OK ] Pairwise/ISPFixture.Behaves/17 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/18
+[       OK ] Pairwise/ISPFixture.Behaves/18 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/19
+[       OK ] Pairwise/ISPFixture.Behaves/19 (0 ms)
+[----------] 20 tests from Pairwise/ISPFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 34 tests from 2 test suites ran. (0 ms total)
+[  PASSED  ] 34 tests.
+
+===== lab09_tests_faulty (faulty build) =====
+Running main() from /Users/dhruvdagar/Documents/board/GamesEngC00303423/C00303423/Lab09/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 34 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 14 tests from EachChoice/ISPFixture
+[ RUN      ] EachChoice/ISPFixture.Behaves/0
+[       OK ] EachChoice/ISPFixture.Behaves/0 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/1
+[       OK ] EachChoice/ISPFixture.Behaves/1 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/2
+[       OK ] EachChoice/ISPFixture.Behaves/2 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/3
+[       OK ] EachChoice/ISPFixture.Behaves/3 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/4
+[       OK ] EachChoice/ISPFixture.Behaves/4 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/5
+[       OK ] EachChoice/ISPFixture.Behaves/5 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/6
+[       OK ] EachChoice/ISPFixture.Behaves/6 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/7
+[       OK ] EachChoice/ISPFixture.Behaves/7 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/8
+[       OK ] EachChoice/ISPFixture.Behaves/8 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/9
+[       OK ] EachChoice/ISPFixture.Behaves/9 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/10
+[       OK ] EachChoice/ISPFixture.Behaves/10 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/11
+[       OK ] EachChoice/ISPFixture.Behaves/11 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/12
+[       OK ] EachChoice/ISPFixture.Behaves/12 (0 ms)
+[ RUN      ] EachChoice/ISPFixture.Behaves/13
+[       OK ] EachChoice/ISPFixture.Behaves/13 (0 ms)
+[----------] 14 tests from EachChoice/ISPFixture (0 ms total)
+
+[----------] 20 tests from Pairwise/ISPFixture
+[ RUN      ] Pairwise/ISPFixture.Behaves/0
+[       OK ] Pairwise/ISPFixture.Behaves/0 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/1
+[       OK ] Pairwise/ISPFixture.Behaves/1 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/2
+[       OK ] Pairwise/ISPFixture.Behaves/2 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/3
+[       OK ] Pairwise/ISPFixture.Behaves/3 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/4
+[       OK ] Pairwise/ISPFixture.Behaves/4 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/5
+[       OK ] Pairwise/ISPFixture.Behaves/5 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/6
+[       OK ] Pairwise/ISPFixture.Behaves/6 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/7
+[       OK ] Pairwise/ISPFixture.Behaves/7 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/8
+[       OK ] Pairwise/ISPFixture.Behaves/8 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/9
+[       OK ] Pairwise/ISPFixture.Behaves/9 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/10
+[       OK ] Pairwise/ISPFixture.Behaves/10 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/11
+[       OK ] Pairwise/ISPFixture.Behaves/11 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/12
+[       OK ] Pairwise/ISPFixture.Behaves/12 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/13
+/Users/dhruvdagar/Documents/board/GamesEngC00303423/C00303423/Lab09/test/lab09_tests.cpp:22: Failure
+Expected equality of these values:
+  inv.addItem(r.name, r.qty, r.weight)
+    Which is: 4-byte object <00-00 00-00>
+  r.expected
+    Which is: 4-byte object <03-00 00-00>
+PW.S.q1000.w50k
+
+[  FAILED  ] Pairwise/ISPFixture.Behaves/13, where GetParam() = 64-byte object <61-00 00-00 00-00 00-00 02-00 00-00 00-00 00-00 B6-A3 C0-6B 01-00 00-01 E8-03 00-00 50-C3 00-00 03-00 00-00 00-00 00-00 50-57 2E-53 2E-71 31-30 30-30 2E-77 35-30 6B-00 80-4A 27-04 01-00 00-0F> (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/14
+/Users/dhruvdagar/Documents/board/GamesEngC00303423/C00303423/Lab09/test/lab09_tests.cpp:22: Failure
+Expected equality of these values:
+  inv.addItem(r.name, r.qty, r.weight)
+    Which is: 4-byte object <00-00 00-00>
+  r.expected
+    Which is: 4-byte object <03-00 00-00>
+PW.M.q1000.w100k
+
+[  FAILED  ] Pairwise/ISPFixture.Behaves/14, where GetParam() = 64-byte object <70-6F 74-69 6F-6E 00-00 D8-7B AC-8F 01-00 00-00 0A-00 00-00 00-00 00-06 E8-03 00-00 A0-86 01-00 03-00 00-00 00-00 00-00 50-57 2E-4D 2E-71 31-30 30-30 2E-77 31-30 30-6B 00-00 00-00 00-00 00-10> (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/15
+[       OK ] Pairwise/ISPFixture.Behaves/15 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/16
+[       OK ] Pairwise/ISPFixture.Behaves/16 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/17
+[       OK ] Pairwise/ISPFixture.Behaves/17 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/18
+[       OK ] Pairwise/ISPFixture.Behaves/18 (0 ms)
+[ RUN      ] Pairwise/ISPFixture.Behaves/19
+[       OK ] Pairwise/ISPFixture.Behaves/19 (0 ms)
+[----------] 20 tests from Pairwise/ISPFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 34 tests from 2 test suites ran. (0 ms total)
+[  PASSED  ] 32 tests.
+[  FAILED  ] 2 tests, listed below:
+[  FAILED  ] Pairwise/ISPFixture.Behaves/13, where GetParam() = 64-byte object <61-00 00-00 00-00 00-00 02-00 00-00 00-00 00-00 B6-A3 C0-6B 01-00 00-01 E8-03 00-00 50-C3 00-00 03-00 00-00 00-00 00-00 50-57 2E-53 2E-71 31-30 30-30 2E-77 35-30 6B-00 80-4A 27-04 01-00 00-0F>
+[  FAILED  ] Pairwise/ISPFixture.Behaves/14, where GetParam() = 64-byte object <70-6F 74-69 6F-6E 00-00 D8-7B AC-8F 01-00 00-00 0A-00 00-00 00-00 00-06 E8-03 00-00 A0-86 01-00 03-00 00-00 00-00 00-00 50-57 2E-4D 2E-71 31-30 30-30 2E-77 31-30 30-6B 00-00 00-00 00-00 00-10>
+
+ 2 FAILED TESTS
