@@ -1,0 +1,5 @@
+if(EXISTS "/Users/dhruvdagar/Documents/board/GamesEngC00303423/C00303423/Lab09/cmake-build-debug/lab09_tests[1]_tests.cmake")
+  include("/Users/dhruvdagar/Documents/board/GamesEngC00303423/C00303423/Lab09/cmake-build-debug/lab09_tests[1]_tests.cmake")
+else()
+  add_test(lab09_tests_NOT_BUILT lab09_tests_NOT_BUILT)
+endif()
